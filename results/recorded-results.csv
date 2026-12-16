@@ -1,0 +1,5 @@
+queue,flow_id,source,destination,packets_sent,packets_received,packets_lost,throughput_kbps,average_delay_ms
+Fifo,1,10.1.2.1,10.1.3.2,1999,1112,887,1061.27,694.576
+Fifo,2,10.1.1.1,10.1.3.2,999,974,25,949.525,433.198
+FqCoDel,1,10.1.2.1,10.1.3.2,1999,1112,887,1061.27,694.576
+FqCoDel,2,10.1.1.1,10.1.3.2,999,974,25,949.525,433.198
